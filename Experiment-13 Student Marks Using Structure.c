@@ -22,3 +22,11 @@ int main()
     printf("Total Marks = %d\n", s.total);
     return 0;
 }
+output
+Enter roll number: 72
+Enter name: Anil Malviya
+Enter marks in two subjects: 
+Student Details
+Roll Number = 72
+Name = Anil
+Total Marks = 1539972782
