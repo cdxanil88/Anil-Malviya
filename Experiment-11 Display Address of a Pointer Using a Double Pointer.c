@@ -11,3 +11,7 @@ int main()
     printf("Address of pointer = %p\n", (void *)pptr);
     return 0;
 }
+output
+Value of a = 10
+Address of a = 0x7ffd6860dba4
+Address of pointer = 0x7ffd6860db98
